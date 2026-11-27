@@ -15,6 +15,7 @@ const YIELD_RATES: Record<CalcClassKey, { label: string; min: number; max: numbe
 
 interface ClientSubmission {
   ref: string;
+  emailNotified: boolean;
   contactName: string;
   organization: string;
   phone: string;
@@ -30,6 +31,7 @@ interface ClientSubmission {
 
 interface FleetSubmission {
   ref: string;
+  emailNotified: boolean;
   ownerName: string;
   companyName: string;
   phone: string;
@@ -305,7 +307,7 @@ export default function M87Landing() {
       if (!res.ok) {
         throw new Error(json.error || 'Could not submit charter request.');
       }
-      setCConfirmed({ ref: json.ref, ...cForm });
+      setCConfirmed({ ref: json.ref, emailNotified: Boolean(json.emailNotified), ...cForm });
     } catch (err) {
       setCErrorMsg(
         err instanceof Error ? err.message : 'Unable to submit right now. Please try again.'
@@ -356,7 +358,7 @@ export default function M87Landing() {
       if (!res.ok) {
         throw new Error(json.error || 'Could not register fleet profile.');
       }
-      setFConfirmed({ ref: json.ref, ...fForm });
+      setFConfirmed({ ref: json.ref, emailNotified: Boolean(json.emailNotified), ...fForm });
     } catch (err) {
       setFErrorMsg(
         err instanceof Error ? err.message : 'Unable to submit right now. Please try again.'
@@ -1214,12 +1216,14 @@ export default function M87Landing() {
                       </form>
                     ) : (
                       <div className="confirm-box">
-                        <span className="confirm-badge">REQUEST LOGGED</span>
+                        <span className="confirm-badge">
+                          {cConfirmed.emailNotified ? 'SAVED & DISPATCH ALERTED' : 'REQUEST SAVED'}
+                        </span>
                         <h3>Your manifest is in the M87 queue.</h3>
                         <p>
-                          Thank you, {cConfirmed.contactName}. Our Nairobi dispatch desk ({CONTACT_EMAIL})
-                          has logged {cConfirmed.organization}&apos;s request and will follow up on{' '}
-                          {cConfirmed.phone}.
+                          Thank you, {cConfirmed.contactName}. {cConfirmed.organization}&apos;s
+                          request has been recorded and forwarded to our Nairobi dispatch desk (
+                          {CONTACT_EMAIL}). We&apos;ll follow up on {cConfirmed.phone}.
                         </p>
                         <div className="confirm-meta">
                           <div>
@@ -1475,12 +1479,14 @@ export default function M87Landing() {
                       </form>
                     ) : (
                       <div className="confirm-box">
-                        <span className="confirm-badge confirm-badge--amber">FLEET LOGGED</span>
+                        <span className="confirm-badge confirm-badge--amber">
+                          {fConfirmed.emailNotified ? 'SAVED & DISPATCH ALERTED' : 'FLEET SAVED'}
+                        </span>
                         <h3>Your fleet is queued for onboarding.</h3>
                         <p>
                           Thank you, {fConfirmed.ownerName}. {fConfirmed.companyName}&apos;s profile
-                          has been logged with our desk ({CONTACT_EMAIL}). We&apos;ll reach out on{' '}
-                          {fConfirmed.phone} to confirm licensing and floor rates.
+                          has been recorded and forwarded to our desk ({CONTACT_EMAIL}). We&apos;ll
+                          reach out on {fConfirmed.phone} to confirm licensing and floor rates.
                         </p>
                         <div className="confirm-meta">
                           <div>
