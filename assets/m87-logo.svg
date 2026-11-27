@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="184 182 638 162" width="638" height="162" role="img" aria-label="M87 Charters Logo">
+  <title>M87 Charters Logo</title>
+  <defs>
+    <linearGradient id="pearlWhite" x1="220" y1="190" x2="640" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F6F2EA" />
+      <stop offset="100%" stop-color="#DDD5C7" />
+    </linearGradient>
+
+    <linearGradient id="sevenToGold" x1="760" y1="220" x2="190" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="14%" stop-color="#F5F0E6" />
+      <stop offset="25%" stop-color="#E2B96A" />
+      <stop offset="34%" stop-color="#E8A63E" />
+      <stop offset="58%" stop-color="#F3B34C" />
+      <stop offset="84%" stop-color="#C97F21" />
+      <stop offset="100%" stop-color="#6B3E09" />
+    </linearGradient>
+
+    <linearGradient id="goldRoadOuter" x1="535" y1="210" x2="770" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A6826" />
+      <stop offset="35%" stop-color="#D99B3E" />
+      <stop offset="68%" stop-color="#F5C86E" />
+      <stop offset="88%" stop-color="#CC8627" />
+      <stop offset="100%" stop-color="#8A5414" />
+    </linearGradient>
+
+    <linearGradient id="goldDash" x1="785" y1="215" x2="680" y2="315" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6CE7A" />
+      <stop offset="55%" stop-color="#E5A541" />
+      <stop offset="100%" stop-color="#B9751F" />
+    </linearGradient>
+  </defs>
+
+  <g id="m87-logo">
+    <path
+      id="bus-mirror"
+      fill="url(#pearlWhite)"
+      d="M 248 224
+         C 237 224, 230 226, 227 232
+         L 222 248
+         C 221 251, 225 253, 228 250
+         L 233 236
+         C 235 231, 240 229, 246 229
+         Z"
+    />
+
+    <path
+      id="bus-and-m"
+      fill="url(#pearlWhite)"
+      fill-rule="evenodd"
+      d="M 540 214
+         C 468 206, 386 188, 332 189
+         C 292 190, 264 202, 249 218
+         C 237 233, 227 268, 224 294
+         L 224 298
+         C 234 303, 252 302, 268 298
+         C 282 294, 294 287, 304 280
+         C 295 292, 282 301, 267 305
+         C 250 310, 232 309, 224 304
+         C 223 313, 226 321, 234 321
+         C 256 320, 294 318, 313 316
+         C 321 315, 327 308, 335 296
+         L 349 274
+         L 391 314
+         L 462 266
+         L 446 314
+         L 482 314
+         L 517 222
+         L 474 222
+         L 401 275
+         L 361 241
+         C 354 235, 338 235, 332 242
+         L 315 267
+         C 313 270, 310 269, 311 266
+         L 325 220
+         C 329 209, 334 204, 344 204
+         C 395 204, 470 212, 540 214
+         Z
+
+         M 257 221
+         C 276 210, 298 205, 317 205
+         C 320 205, 321 207, 320 210
+         L 301 268
+         C 299 272, 296 274, 291 275
+         C 271 281, 249 285, 235 286
+         C 232 286, 231 284, 232 280
+         C 236 260, 244 236, 252 225
+         C 254 223, 255 222, 257 221
+         Z"
+    />
+
+    <path
+      id="number-8"
+      fill="url(#pearlWhite)"
+      fill-rule="evenodd"
+      d="M 552 222
+         L 614 222
+         C 634 222, 642 232, 636 247
+         C 633 256, 625 262, 614 265
+         C 624 269, 627 278, 622 290
+         C 614 306, 600 314, 578 314
+         L 522 314
+         C 500 314, 492 303, 499 287
+         C 503 277, 512 270, 524 266
+         C 516 262, 514 253, 518 243
+         C 524 229, 535 222, 552 222
+         Z
+
+         M 558 238
+         C 551 238, 547 241, 545 246
+         C 543 251, 546 254, 553 254
+         L 596 254
+         C 603 254, 608 251, 610 246
+         C 612 241, 609 238, 602 238
+         Z
+
+         M 541 278
+         C 533 278, 529 282, 526 287
+         C 524 293, 528 296, 536 296
+         L 582 296
+         C 590 296, 595 293, 597 287
+         C 599 282, 595 278, 588 278
+         Z"
+    />
+
+    <path
+      id="number-7-and-underline"
+      fill="url(#sevenToGold)"
+      d="M 647 222
+         L 757 222
+         C 768 222, 771 229, 764 237
+         C 731 264, 676 296, 626 322
+         C 616 327, 605 328, 590 328
+         C 456 328, 308 330, 190 337
+         C 308 326, 456 322, 588 322
+         C 599 322, 607 319, 616 314
+         L 732 241
+         L 645 241
+         C 648 235, 648 228, 647 222
+         Z"
+    />
+
+    <path
+      id="highway-outer-edge"
+      fill="url(#goldRoadOuter)"
+      d="M 535 214
+         C 610 211, 710 202, 766 205
+         C 800 207, 815 218, 809 236
+         C 801 259, 775 293, 748 326
+         L 716 326
+         C 749 289, 788 252, 798 232
+         C 804 220, 795 211, 764 209
+         C 708 206, 610 214, 535 214
+         Z"
+    />
+
+    <g id="highway-dashes" fill="url(#goldDash)">
+      <path d="M 678 313 L 693 313 L 716 295 L 702 295 Z" />
+      <path d="M 720 282 L 732 282 L 749 269 L 738 269 Z" />
+      <path d="M 752 259 L 761 259 L 774 248 L 766 248 Z" />
+      <path d="M 774 240 L 781 240 L 788 231 L 782 231 Z" />
+      <path d="M 784 225 L 788 225 C 789 221, 787 218, 784 217 L 780 218 C 783 220, 785 222, 784 225 Z" />
+      <path d="M 772 214 L 777 215 C 774 213, 769 212, 764 211 L 762 212 C 766 213, 770 213, 772 214 Z" />
+    </g>
+  </g>
+</svg>

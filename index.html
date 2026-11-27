@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M87 Charters (by Messier 87) &mdash; Nairobi Fleet Dispatch &amp; Executive Bus Charters</title>
+  <meta name="description" content="M87 Charters by Messier 87 connects vetted Nairobi coaches, coasters, and executive vans with corporate, institutional, and event demand—unlocking off-peak yield for fleet owners." />
+  <meta name="keywords" content="M87 Charters, Messier 87, Nairobi bus charter, corporate shuttle Nairobi, off-peak fleet utilization Kenya, coaster hire Nairobi, executive coach hire Kenya" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="M87 Charters (by Messier 87) — Nairobi Executive Bus Charters &amp; Fleet Dispatch" />
+  <meta property="og:description" content="Executive buses on schedule. Zero idle off-peak hours. Nairobi's B2B fleet utilization and private charter network." />
+  <meta property="og:image" content="assets/hero-coach.jpg" />
+  <meta property="og:locale" content="en_KE" />
+
+  <!-- Favicon (Official M87 Mark) -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "M87 Charters",
+    "legalName": "Messier 87",
+    "logo": "assets/m87-logo.svg",
+    "alternateName": ["M87", "Messier 87 Charters", "M87 Charters Kenya"],
+    "description": "Nairobi B2B fleet utilization and private charter dispatch network connecting vetted coaches, coasters, and executive vans with corporate, institutional, and event demand.",
+    "areaServed": {
+      "@type": "City",
+      "name": "Nairobi",
+      "addressCountry": "KE"
+    },
+    "serviceType": [
+      "Corporate Bus Charters",
+      "Off-Peak Fleet Dispatch",
+      "Institutional & Event Coach Hire",
+      "Airport and SGR Group Transfers"
+    ]
+  }
+  </script>
+</head>
+<body>
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<div class="m87-app" id="top">
+  <!-- FLOATING CINEMA TOPBAR -->
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar__inner">
+      <a href="#top" class="brand" aria-label="M87 Charters by Messier 87">
+        <img class="brand__logo" src="assets/m87-logo.svg" alt="M87 Charters" width="126" height="32" />
+        <span class="brand__divider" aria-hidden="true"></span>
+        <span class="brand__tag">CHARTERS &middot; NBO</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="#network">Network</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#yield">Off-Peak Yield</a>
+        <a href="#protocol">Protocol</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button type="button" class="link-btn" data-open-tab="fleet">List Your Fleet</button>
+        <button type="button" class="pill-btn pill-btn--amber pill-btn--sm" data-open-tab="client">Request a Bus</button>
+      </div>
+
+      <button type="button" class="menu-btn" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileDrawer" hidden>
+      <a href="#network">Network</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#yield">Off-Peak Yield</a>
+      <a href="#protocol">Protocol</a>
+      <div class="mobile-nav__actions">
+        <button type="button" class="pill-btn pill-btn--amber" data-open-tab="client">Request a Bus</button>
+        <button type="button" class="pill-btn pill-btn--glass" data-open-tab="fleet">List Your Fleet</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CHAPTER 01: FULL-BLEED CINEMA HERO -->
+  <section class="hero" aria-label="M87 Charters Nairobi">
+    <div class="hero__media">
+      <video
+        class="hero__video"
+        id="heroVideo"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="assets/hero-coach.jpg"
+        aria-hidden="true"
+      >
+        <source src="assets/hero-reel.mp4" type="video/mp4" />
+      </video>
+      <img class="hero__fallback" src="assets/hero-coach.jpg" alt="" aria-hidden="true" />
+    </div>
+
+    <div class="hero__scrim" aria-hidden="true"></div>
+
+    <div class="wrap hero__content">
+      <div class="hero__eyebrow hero-stagger">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>NAIROBI DISPATCH NETWORK &middot; BY MESSIER 87</span>
+      </div>
+
+      <h1 class="hero__title hero-stagger">
+        Executive coaches.<br />
+        Zero <em>idle</em> hours.
+      </h1>
+
+      <p class="hero__sub hero-stagger">
+        Private charter dispatch for Nairobi organizations&mdash;and off-peak yield for quality fleet owners.
+      </p>
+
+      <div class="hero__actions hero-stagger">
+        <button type="button" class="pill-btn pill-btn--amber pill-btn--lg" data-open-tab="client">
+          <span>Request a Bus</span>
+          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true">
+            <path d="M4.5 10h11m0 0-4.2-4.2M15.5 10l-4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button type="button" class="pill-btn pill-btn--glass pill-btn--lg" data-open-tab="fleet">
+          <span>List Your Fleet</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- BOTTOM PINNED GLASS TELEMETRY STRIP -->
+    <div class="hero__bar">
+      <div class="wrap hero__bar-inner">
+        <div class="telemetry-grid">
+          <div class="telemetry-cell">
+            <span class="telemetry-cell__k">OFF-PEAK WINDOW</span>
+            <span class="telemetry-cell__v">09:30 &ndash; 15:30 EAT</span>
+          </div>
+          <div class="telemetry-cell">
+            <span class="telemetry-cell__k">FLEET CLASSES</span>
+            <span class="telemetry-cell__v">14 / 33 / 49 PAX</span>
+          </div>
+          <div class="telemetry-cell">
+            <span class="telemetry-cell__k">COMPLIANCE</span>
+            <span class="telemetry-cell__v">NTSA Contract Hire</span>
+          </div>
+        </div>
+
+        <button type="button" class="reel-toggle" id="reelToggle" aria-label="Pause or play background reel">
+          <span class="reel-toggle__dot"></span>
+          <span id="reelToggleText">LIVE REEL</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 02: DUAL-AUDIENCE FULL-BLEED PHOTOGRAPHIC STAGE -->
+  <section class="stage-split" id="network" aria-label="For Clients and Fleet Owners">
+    <!-- PANEL A: CLIENTS -->
+    <article class="stage-panel reveal">
+      <figure class="stage-panel__media">
+        <img src="assets/cabin-interior.jpg" alt="Quiet executive charter coach cabin at sunset" loading="lazy" />
+      </figure>
+      <div class="stage-panel__scrim" aria-hidden="true"></div>
+      <div class="stage-panel__body">
+        <span class="micro-tag">01 / FOR ORGANIZATIONS</span>
+        <h2 class="stage-panel__title">Certainty for every group manifest.</h2>
+        <p class="stage-panel__line">Vetted vehicles, arrival buffers, and one invoice&mdash;zero brokerage chaos.</p>
+        <div class="chip-row">
+          <span>Corporate Shuttles</span>
+          <span>JKIA &amp; SGR</span>
+          <span>Colleges &amp; NGOs</span>
+          <span>Events</span>
+        </div>
+        <button type="button" class="pill-btn pill-btn--light" data-open-tab="client">Request a Bus &rarr;</button>
+      </div>
+    </article>
+
+    <!-- PANEL B: FLEET OWNERS -->
+    <article class="stage-panel reveal" style="--delay: 120ms">
+      <figure class="stage-panel__media">
+        <img src="assets/fleet-aerial.jpg" alt="Executive buses and coasters aligned at a lit Nairobi fleet yard at dusk" loading="lazy" />
+      </figure>
+      <div class="stage-panel__scrim" aria-hidden="true"></div>
+      <div class="stage-panel__body">
+        <span class="micro-tag micro-tag--amber">02 / FOR FLEET PARTNERS</span>
+        <h2 class="stage-panel__title">Turn parked capacity into yield.</h2>
+        <p class="stage-panel__line">Keep your peak shifts. Let M87 dispatch your quiet mid-day and weekend hours.</p>
+        <div class="chip-row">
+          <span>09:30&ndash;15:30 Fill</span>
+          <span>Peak-Return Buffer</span>
+          <span>0% Listing Fee</span>
+          <span>Your Floor Rate</span>
+        </div>
+        <button type="button" class="pill-btn pill-btn--amber" data-open-tab="fleet">List Your Fleet &rarr;</button>
+      </div>
+    </article>
+  </section>
+
+  <!-- CHAPTER 03: THE FLEET GALLERY (WARM SANDSTONE BREATHER) -->
+  <section class="gallery-section" id="fleet">
+    <div class="wrap">
+      <div class="section-intro reveal">
+        <div>
+          <span class="kicker">THE FLEET</span>
+          <h2 class="display-title">Three vetted tiers.</h2>
+        </div>
+        <p class="section-intro__note">NTSA-inspected, insured, chauffeured. Select a tier to pre-fill your quote.</p>
+      </div>
+
+      <div class="fleet-gallery">
+        <!-- TIER 1 -->
+        <article class="vehicle-card reveal" data-select-vehicle="14-Seater Executive Van" tabindex="0" role="button" aria-label="Request 14-Seater Executive Van">
+          <div class="vehicle-card__frame curtain-reveal">
+            <img src="assets/fleet-van.jpg" alt="14-Seater Executive Tour Van outside a Nairobi hotel at dusk" loading="lazy" />
+            <span class="vehicle-card__pax">10&ndash;14 PAX</span>
+          </div>
+          <div class="vehicle-card__meta">
+            <div>
+              <h3>Executive Van</h3>
+              <p>Leadership teams, JKIA VIP &amp; agile city runs.</p>
+            </div>
+            <span class="vehicle-card__cta">Select &rarr;</span>
+          </div>
+        </article>
+
+        <!-- TIER 2 -->
+        <article class="vehicle-card reveal" style="--delay: 90ms" data-select-vehicle="29-33 Seater Coaster" tabindex="0" role="button" aria-label="Request 29 to 33 Seater Coaster">
+          <div class="vehicle-card__frame curtain-reveal">
+            <img src="assets/fleet-coaster.jpg" alt="33-Seater Executive Coaster moving along a sunlit Nairobi business boulevard" loading="lazy" />
+            <span class="vehicle-card__pax vehicle-card__pax--amber">29&ndash;33 PAX</span>
+          </div>
+          <div class="vehicle-card__meta">
+            <div>
+              <h3>Executive Coaster</h3>
+              <p>Corporate shifts, campuses &amp; conference loops.</p>
+            </div>
+            <span class="vehicle-card__cta">Select &rarr;</span>
+          </div>
+        </article>
+
+        <!-- TIER 3 -->
+        <article class="vehicle-card reveal" style="--delay: 180ms" data-select-vehicle="45-51 Seater Coach" tabindex="0" role="button" aria-label="Request 45 to 51 Seater Highway Coach">
+          <div class="vehicle-card__frame curtain-reveal">
+            <img src="assets/fleet-coach.jpg" alt="51-Seater Luxury Highway Coach overlooking the Rift Valley escarpment at golden hour" loading="lazy" />
+            <span class="vehicle-card__pax">45&ndash;51 PAX</span>
+          </div>
+          <div class="vehicle-card__meta">
+            <div>
+              <h3>Highway Coach</h3>
+              <p>Delegations, SGR luggage bays &amp; county day-trips.</p>
+            </div>
+            <span class="vehicle-card__cta">Select &rarr;</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 04: OFF-PEAK FLEET ECONOMICS (INTERACTIVE STAGE) -->
+  <section class="yield-section" id="yield">
+    <div class="wrap">
+      <div class="section-intro section-intro--dark reveal">
+        <div>
+          <span class="kicker kicker--amber">OFF-PEAK ECONOMICS</span>
+          <h2 class="display-title display-title--light">Recover the six quiet hours.</h2>
+        </div>
+        <p class="section-intro__note section-intro__note--light">Every dispatch enforces a 45&ndash;60 min traffic buffer before evening peak.</p>
+      </div>
+
+      <!-- KINETIC 24-HOUR UTILIZATION RIBBON -->
+      <div class="ribbon reveal" aria-label="Daily bus utilization schedule">
+        <div class="ribbon__seg ribbon__seg--muted" style="--w: 24%">
+          <span class="ribbon__time">06:00&ndash;09:00</span>
+          <span class="ribbon__name">Morning Peak</span>
+        </div>
+        <div class="ribbon__seg ribbon__seg--active" style="--w: 48%">
+          <span class="ribbon__time">09:30&ndash;15:30 EAT &middot; M87 DISPATCH</span>
+          <span class="ribbon__name">Idle Yard Hours &rarr; Contract Yield</span>
+        </div>
+        <div class="ribbon__seg ribbon__seg--muted" style="--w: 28%">
+          <span class="ribbon__time">16:30&ndash;19:30</span>
+          <span class="ribbon__name">Evening Peak Protected</span>
+        </div>
+      </div>
+
+      <!-- STREAMLINED CALCULATOR STAGE -->
+      <div class="calc-stage reveal">
+        <div class="calc-readout">
+          <span class="micro-tag micro-tag--amber">ESTIMATED MONTHLY INCREMENTAL GROSS</span>
+          <div class="calc-readout__figure" id="calcMonthly">KES 336,000 &ndash; 456,000</div>
+          <div class="calc-readout__sub">
+            Annualized idle recovery: <strong id="calcAnnual">KES 4.03M &ndash; 5.47M</strong>
+          </div>
+          <p class="calc-readout__note">Illustrative Nairobi off-peak charter benchmarks. Zero listing fee; you approve every rate.</p>
+        </div>
+
+        <div class="calc-controls">
+          <div class="calc-row">
+            <span class="calc-label">Vehicle Class</span>
+            <div class="tier-pills" role="radiogroup" aria-label="Vehicle class">
+              <button type="button" class="tier-pill" data-calc-class="van" aria-pressed="false">14-Seat Van</button>
+              <button type="button" class="tier-pill is-active" data-calc-class="coaster" aria-pressed="true">33-Seat Coaster</button>
+              <button type="button" class="tier-pill" data-calc-class="coach" aria-pressed="false">49-Seat Coach</button>
+            </div>
+          </div>
+
+          <div class="calc-row">
+            <div class="calc-row__head">
+              <label class="calc-label" for="calcVehicles">Vehicles Available</label>
+              <output class="calc-val" id="calcVehiclesOut">2 vehicles</output>
+            </div>
+            <input type="range" id="calcVehicles" class="slider" min="1" max="15" value="2" />
+          </div>
+
+          <div class="calc-row">
+            <div class="calc-row__head">
+              <label class="calc-label" for="calcDays">Off-Peak / Weekend Days per Week</label>
+              <output class="calc-val" id="calcDaysOut">3 days / wk</output>
+            </div>
+            <input type="range" id="calcDays" class="slider" min="1" max="6" value="3" />
+          </div>
+
+          <button type="button" class="pill-btn pill-btn--amber pill-btn--full" id="calcPrefillBtn">
+            List This Fleet Configuration &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 05: PROTOCOL RAIL + CORRIDOR MARQUEE -->
+  <section class="protocol-section" id="protocol">
+    <div class="wrap">
+      <div class="protocol-rail reveal">
+        <div class="protocol-step">
+          <span class="protocol-step__num">01</span>
+          <h3>Window Match</h3>
+          <p>Manifests pair directly with vetted coaches already positioned nearby.</p>
+        </div>
+        <div class="protocol-step">
+          <span class="protocol-step__num">02</span>
+          <h3>NTSA &amp; Buffer Lock</h3>
+          <p>Licensing, insurance, and Nairobi return buffers verified before fixed quote.</p>
+        </div>
+        <div class="protocol-step">
+          <span class="protocol-step__num">03</span>
+          <h3>Tracked Settlement</h3>
+          <p>Live dispatch check-ins for clients; clean post-trip payout for owners.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- AMBIENT CORRIDOR & COMPLIANCE MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>UPPER HILL</span><span>&middot;</span>
+        <span>WESTLANDS</span><span>&middot;</span>
+        <span>JKIA TRANSFERS</span><span>&middot;</span>
+        <span>SYOKIMAU SGR</span><span>&middot;</span>
+        <span>KAREN</span><span>&middot;</span>
+        <span>NAIVASHA</span><span>&middot;</span>
+        <span>NTSA INSPECTED</span><span>&middot;</span>
+        <span>PRIVATE CONTRACT HIRE</span><span>&middot;</span>
+        <span>COMMERCIAL INSURED</span><span>&middot;</span>
+        <span>UPPER HILL</span><span>&middot;</span>
+        <span>WESTLANDS</span><span>&middot;</span>
+        <span>JKIA TRANSFERS</span><span>&middot;</span>
+        <span>SYOKIMAU SGR</span><span>&middot;</span>
+        <span>KAREN</span><span>&middot;</span>
+        <span>NAIVASHA</span><span>&middot;</span>
+        <span>NTSA INSPECTED</span><span>&middot;</span>
+        <span>PRIVATE CONTRACT HIRE</span><span>&middot;</span>
+        <span>COMMERCIAL INSURED</span><span>&middot;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 06: DUAL INTAKE STUDIO -->
+  <section class="intake-section" id="intake-hub">
+    <div class="wrap">
+      <div class="intake-studio reveal">
+        <!-- LEFT VISUAL ANCHOR & SWITCHER -->
+        <aside class="intake-aside">
+          <div class="intake-brand">
+            <img class="intake-brand__logo" src="assets/m87-logo.svg" alt="M87 Charters" width="150" height="38" />
+            <span class="orbital-badge__coords">-1.2921&deg; S &middot; 36.8219&deg; E</span>
+          </div>
+
+          <span class="kicker kicker--amber">DISPATCH DESK</span>
+          <h2 class="intake-aside__title">Move a group or list an idle bus.</h2>
+          <p class="intake-aside__copy">Direct Nairobi coordination. Written quotes and rapid fleet vetting.</p>
+
+          <div class="intake-switcher" role="tablist" aria-label="Select intake form">
+            <button type="button" class="switch-card is-active" id="tabClient" role="tab" aria-selected="true" aria-controls="panelClient" data-form-tab="client">
+              <span class="switch-card__num">01</span>
+              <span>
+                <strong>Request a Bus</strong>
+                <small>Organizations &amp; Events</small>
+              </span>
+            </button>
+            <button type="button" class="switch-card" id="tabFleet" role="tab" aria-selected="false" aria-controls="panelFleet" data-form-tab="fleet">
+              <span class="switch-card__num">02</span>
+              <span>
+                <strong>List Your Fleet</strong>
+                <small>Bus &amp; Coach Owners</small>
+              </span>
+            </button>
+          </div>
+        </aside>
+
+        <!-- RIGHT CLEAN FORM SURFACE -->
+        <div class="intake-surface">
+          <!-- CLIENT FORM -->
+          <div class="form-panel" id="panelClient" role="tabpanel" aria-labelledby="tabClient">
+            <form id="clientForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="cName">Full Name <span class="req">*</span></label>
+                  <input type="text" id="cName" name="contactName" placeholder="Grace Wanjiku" required />
+                </div>
+
+                <div class="field">
+                  <label for="cOrg">Organization / Group <span class="req">*</span></label>
+                  <input type="text" id="cOrg" name="organization" placeholder="Horizon Advisory" required />
+                </div>
+
+                <div class="field">
+                  <label for="cPhone">Phone / WhatsApp <span class="req">*</span></label>
+                  <input type="tel" id="cPhone" name="phone" placeholder="+254 7XX XXX XXX" required />
+                </div>
+
+                <div class="field">
+                  <label for="cEmail">Work Email <span class="req">*</span></label>
+                  <input type="email" id="cEmail" name="email" placeholder="ops@organization.co.ke" required />
+                </div>
+
+                <div class="field">
+                  <label for="cVehicle">Vehicle Class <span class="req">*</span></label>
+                  <select id="cVehicle" name="vehicleClass" required>
+                    <option value="">Select tier...</option>
+                    <option value="14-Seater Executive Van">14-Seater Executive Van</option>
+                    <option value="29-33 Seater Coaster">29&ndash;33 Seater Coaster</option>
+                    <option value="45-51 Seater Coach">45&ndash;51 Seater Highway Coach</option>
+                    <option value="Multiple Vehicles">Multiple Vehicles (52+ PAX)</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="cTripType">Charter Type <span class="req">*</span></label>
+                  <select id="cTripType" name="tripType" required>
+                    <option value="">Select category...</option>
+                    <option value="Corporate Staff Shuttle">Corporate Shuttle / Recurring</option>
+                    <option value="Conference / NGO Delegation">Conference / NGO Delegation</option>
+                    <option value="School / College Excursion">School / College Field Trip</option>
+                    <option value="JKIA Airport / SGR Transfer">JKIA / SGR Transfer</option>
+                    <option value="Church / Wedding / Event">Church, Wedding or Event</option>
+                    <option value="County Day-Trip">County Day-Trip</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="cPickup">Pickup Zone <span class="req">*</span></label>
+                  <input type="text" id="cPickup" name="pickup" placeholder="Westlands / Upper Hill" required />
+                </div>
+
+                <div class="field">
+                  <label for="cDestination">Destination <span class="req">*</span></label>
+                  <input type="text" id="cDestination" name="destination" placeholder="JKIA / Naivasha" required />
+                </div>
+
+                <div class="field">
+                  <label for="cDate">Start Date <span class="req">*</span></label>
+                  <input type="date" id="cDate" name="tripDate" required />
+                </div>
+
+                <div class="field">
+                  <label for="cWindow">Time Window <span class="req">*</span></label>
+                  <select id="cWindow" name="timeWindow" required>
+                    <option value="Off-Peak Mid-Day (09:30-15:30 EAT)">Off-Peak (09:30&ndash;15:30 EAT)</option>
+                    <option value="Full Day Charter">Full Day Charter</option>
+                    <option value="Morning / Evening Corporate Shift">Morning / Evening Shift</option>
+                    <option value="Recurring Contract">Recurring Weekly / Monthly</option>
+                    <option value="Weekend Charter">Weekend Event</option>
+                  </select>
+                </div>
+
+                <div class="field field--full">
+                  <label for="cNotes">Manifest Notes</label>
+                  <textarea id="cNotes" name="notes" rows="2" placeholder="Passenger count, luggage, or return deadline (optional)"></textarea>
+                </div>
+              </div>
+
+              <div class="form-error" id="clientError" role="alert" hidden></div>
+
+              <div class="form-submit-row">
+                <span class="form-hint">No obligation until you approve the written quote.</span>
+                <button type="submit" class="pill-btn pill-btn--amber pill-btn--lg">Submit Charter Request &rarr;</button>
+              </div>
+            </form>
+
+            <div class="confirm-box" id="clientConfirm" hidden>
+              <span class="confirm-badge">REQUEST LOGGED</span>
+              <h3>Your manifest is in the M87 queue.</h3>
+              <p id="clientConfirmMsg"></p>
+              <div class="confirm-meta" id="clientConfirmMeta"></div>
+              <button type="button" class="pill-btn pill-btn--outline-dark" data-reset-form="client">Submit Another Request</button>
+            </div>
+          </div>
+
+          <!-- FLEET OWNER FORM -->
+          <div class="form-panel" id="panelFleet" role="tabpanel" aria-labelledby="tabFleet" hidden>
+            <form id="fleetForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fName">Owner / Manager Name <span class="req">*</span></label>
+                  <input type="text" id="fName" name="ownerName" placeholder="David Kamau" required />
+                </div>
+
+                <div class="field">
+                  <label for="fCompany">Company / SACCO <span class="req">*</span></label>
+                  <input type="text" id="fCompany" name="companyName" placeholder="Riftline Coaches Ltd" required />
+                </div>
+
+                <div class="field">
+                  <label for="fPhone">Direct Phone <span class="req">*</span></label>
+                  <input type="tel" id="fPhone" name="phone" placeholder="+254 7XX XXX XXX" required />
+                </div>
+
+                <div class="field">
+                  <label for="fEmail">Email Address</label>
+                  <input type="email" id="fEmail" name="email" placeholder="fleet@operator.co.ke (optional)" />
+                </div>
+
+                <div class="field">
+                  <label for="fClass">Vehicle Class <span class="req">*</span></label>
+                  <select id="fClass" name="vehicleClass" required>
+                    <option value="">Select primary tier...</option>
+                    <option value="14-Seater Executive Van">14-Seater Executive Vans</option>
+                    <option value="29-33 Seater Coaster">29&ndash;33 Seater Coasters</option>
+                    <option value="45-51 Seater Coach">45&ndash;51 Seater Highway Coaches</option>
+                    <option value="Mixed Fleet">Mixed Fleet</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="fCount">Available Vehicles <span class="req">*</span></label>
+                  <input type="number" id="fCount" name="fleetCount" min="1" max="200" placeholder="3" required />
+                </div>
+
+                <div class="field">
+                  <label for="fLicense">Licensing Category <span class="req">*</span></label>
+                  <select id="fLicense" name="licenseType" required>
+                    <option value="">Select license...</option>
+                    <option value="Tour Service License (TSL)">Tour Service License (TSL)</option>
+                    <option value="Private / Institutional Contract Hire">Private / Contract Hire</option>
+                    <option value="PSV / SACCO Licensed">PSV / SACCO Licensed</option>
+                    <option value="Mixed Licenses">Mixed Licenses</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="fBase">Nairobi Yard / Base <span class="req">*</span></label>
+                  <input type="text" id="fBase" name="baseLocation" placeholder="Mombasa Rd / Ruiru / Karen" required />
+                </div>
+
+                <div class="field field--full">
+                  <label for="fAvailability">Open Dispatch Windows <span class="req">*</span></label>
+                  <select id="fAvailability" name="idleWindows" required>
+                    <option value="Weekday Off-Peak (09:30-15:30 EAT)">Weekday Off-Peak (09:30&ndash;15:30 EAT)</option>
+                    <option value="Weekday Off-Peak + Weekends">Weekday Off-Peak + Weekends</option>
+                    <option value="Weekends Only">Weekends Only</option>
+                    <option value="Full-Day &amp; Multi-Day Availability">Full-Day / Multi-Day</option>
+                    <option value="Dedicated Corporate Contracts">Dedicated Corporate Contracts</option>
+                  </select>
+                </div>
+
+                <div class="field field--full">
+                  <label for="fNotes">Vehicle &amp; Floor-Rate Notes</label>
+                  <textarea id="fNotes" name="notes" rows="2" placeholder="Model years, AC, or minimum off-peak rate (optional)"></textarea>
+                </div>
+              </div>
+
+              <div class="form-error" id="fleetError" role="alert" hidden></div>
+
+              <div class="form-submit-row">
+                <span class="form-hint">0% listing fee. You confirm rates before every dispatch.</span>
+                <button type="submit" class="pill-btn pill-btn--dark pill-btn--lg">Register Fleet &rarr;</button>
+              </div>
+            </form>
+
+            <div class="confirm-box" id="fleetConfirm" hidden>
+              <span class="confirm-badge confirm-badge--amber">FLEET LOGGED</span>
+              <h3>Your fleet is queued for onboarding.</h3>
+              <p id="fleetConfirmMsg"></p>
+              <div class="confirm-meta" id="fleetConfirmMeta"></div>
+              <button type="button" class="pill-btn pill-btn--outline-dark" data-reset-form="fleet">Register Another Fleet</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHITECTURAL FOOTER -->
+  <footer class="footer">
+    <div class="wrap footer__top">
+      <div class="footer__brand">
+        <img class="footer__logo" src="assets/m87-logo.svg" alt="M87 Charters by Messier 87" width="142" height="36" />
+        <p>Nairobi fleet utilization &amp; executive private charter dispatch by Messier 87.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#intake-hub" data-open-tab="client">Request a Bus</a>
+        <a href="#intake-hub" data-open-tab="fleet">List Your Fleet</a>
+        <a href="#fleet">Fleet Tiers</a>
+        <a href="#yield">Yield Estimator</a>
+      </div>
+
+      <div class="footer__meta">
+        <span>Nairobi &middot; JKIA &middot; SGR &middot; Counties</span>
+        <span>Mon&ndash;Sun &middot; 06:00&ndash;21:00 EAT</span>
+        <span>&copy; 2026 Messier 87</span>
+      </div>
+    </div>
+
+    <div class="footer__wordmark" aria-hidden="true">MESSIER 87</div>
+  </footer>
+
+  <!-- PROTOTYPE LEAD LOG DRAWER (auto-hides once formEndpoint is configured) -->
+  <div class="proto-drawer" id="protoDrawer" hidden>
+    <button type="button" class="proto-pill" id="protoToggle" aria-expanded="false">
+      <span class="proto-dot"></span>
+      <span>Lead Log (<strong id="protoCount">0</strong>)</span>
+    </button>
+    <div class="proto-panel" id="protoPanel" hidden>
+      <div class="proto-panel__head">
+        <strong>Captured Leads (Local)</strong>
+        <div class="proto-panel__btns">
+          <button type="button" id="protoCopyBtn">Copy JSON</button>
+          <button type="button" id="protoClearBtn">Clear</button>
+        </div>
+      </div>
+      <div class="proto-panel__list" id="protoList"></div>
+      <p class="proto-panel__hint">Configure <code>M87_CONFIG.formEndpoint</code> in <code>app.js</code> to go live.</p>
+    </div>
+  </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
