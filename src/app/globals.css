@@ -22,9 +22,9 @@
   --line-light: #ddd6ca;
   --line-light-strong: #c4bcae;
 
-  --font-display: 'Instrument Serif', Georgia, serif;
-  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-display: var(--font-instrument-serif), Georgia, serif;
+  --font-body: var(--font-manrope), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
 
   --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --max-w: 1240px;
@@ -225,7 +225,7 @@ a {
 }
 
 /* =================================================
-   PILL BUTTONS (TACTILE SHIMMER)
+   PILL BUTTONS
    ================================================= */
 .pill-btn {
   position: relative;
@@ -251,6 +251,11 @@ a {
 
 .pill-btn:active {
   transform: translateY(0);
+}
+
+.pill-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
 }
 
 .pill-btn--sm {
@@ -425,7 +430,6 @@ a {
   gap: 14px;
 }
 
-/* Entrance choreography */
 .hero-stagger {
   animation: heroRise 0.9s var(--ease-expo) both;
 }
@@ -843,7 +847,7 @@ a {
 
 .calc-readout__figure {
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 4.6vw, 4rem);
+  font-size: clamp(2.5rem, 4.4vw, 3.85rem);
   line-height: 1.02;
   color: var(--amber-bright);
   margin: 8px 0 12px;
@@ -1050,9 +1054,25 @@ a {
 }
 
 .intake-aside__copy {
-  margin: 0 0 32px;
+  margin: 0 0 18px;
   font-size: 0.9rem;
   color: var(--ink-muted);
+}
+
+.intake-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--amber-bright);
+  margin-bottom: 28px;
+  transition: opacity 0.2s ease;
+}
+
+.intake-contact:hover {
+  text-decoration: underline;
+  opacity: 0.9;
 }
 
 .intake-switcher {
@@ -1118,10 +1138,6 @@ a {
 .intake-surface {
   background: var(--ivory);
   padding: clamp(28px, 4vw, 44px);
-}
-
-.form-panel[hidden] {
-  display: none;
 }
 
 .form-grid {
@@ -1217,10 +1233,6 @@ a {
   border: 1px solid var(--line-light-strong);
 }
 
-.confirm-box[hidden] {
-  display: none;
-}
-
 .confirm-badge {
   display: inline-block;
   font-family: var(--font-mono);
@@ -1276,6 +1288,12 @@ a {
   color: var(--ink-dark-muted);
 }
 
+.confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 /* =================================================
    ARCHITECTURAL FOOTER
    ================================================= */
@@ -1314,13 +1332,18 @@ a {
   font-size: 0.85rem;
 }
 
-.footer__links a:hover {
+.footer__links a:hover,
+.footer__email:hover {
   color: var(--amber-bright);
 }
 
 .footer__meta {
   font-family: var(--font-mono);
   font-size: 0.74rem;
+}
+
+.footer__email {
+  color: var(--ink-light);
 }
 
 .footer__wordmark {
@@ -1364,124 +1387,10 @@ a {
 }
 
 /* =================================================
-   PROTOTYPE LEAD LOG DRAWER
-   ================================================= */
-.proto-drawer {
-  position: fixed;
-  right: 18px;
-  bottom: 18px;
-  z-index: 80;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 8px;
-}
-
-.proto-drawer[hidden] {
-  display: none;
-}
-
-.proto-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 9px 14px;
-  border-radius: 999px;
-  border: 1px solid var(--line-dark-strong);
-  background: rgba(7, 9, 13, 0.92);
-  backdrop-filter: blur(12px);
-  color: var(--ink-light);
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  cursor: pointer;
-}
-
-.proto-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--amber);
-}
-
-.proto-panel {
-  width: min(360px, calc(100vw - 32px));
-  background: var(--obsidian-2);
-  color: var(--ink-light);
-  border: 1px solid var(--line-dark-strong);
-  border-radius: 12px;
-  padding: 14px;
-  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
-}
-
-.proto-panel[hidden] {
-  display: none;
-}
-
-.proto-panel__head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 0.78rem;
-  margin-bottom: 10px;
-}
-
-.proto-panel__btns {
-  display: flex;
-  gap: 6px;
-}
-
-.proto-panel__btns button {
-  background: var(--obsidian);
-  border: 1px solid var(--line-dark-strong);
-  color: var(--ink-light);
-  border-radius: 6px;
-  padding: 4px 8px;
-  font-size: 0.7rem;
-  cursor: pointer;
-}
-
-.proto-panel__list {
-  max-height: 210px;
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-
-.proto-item {
-  padding: 9px 10px;
-  border-radius: 8px;
-  background: var(--obsidian);
-  border: 1px solid var(--line-dark);
-  font-size: 0.76rem;
-}
-
-.proto-item__head {
-  display: flex;
-  justify-content: space-between;
-  font-family: var(--font-mono);
-  color: var(--amber-bright);
-  margin-bottom: 3px;
-}
-
-.proto-panel__hint {
-  margin: 0;
-  font-size: 0.7rem;
-  color: var(--ink-muted);
-}
-
-.proto-panel__hint code {
-  font-family: var(--font-mono);
-  color: var(--amber-bright);
-}
-
-/* =================================================
    REDUCED MOTION
    ================================================= */
 @media (prefers-reduced-motion: reduce) {
   .hero-stagger,
-  .orbit-spin,
   .marquee__track,
   .status-dot,
   .ribbon__seg--active {
@@ -1492,7 +1401,6 @@ a {
   .js-motion .curtain-reveal {
     opacity: 1 !important;
     transform: none !important;
-    clip-path: none !important;
   }
 }
 
